@@ -21,6 +21,12 @@ A MES software needs to have 3 basic components.
 
 # 4. SYSTEM OVERVIEW
 
+
+## Procedure Management
+* Recipe Designing
+
+***
+
 ## Production Management
 * Order Execution
 * Batch Management
@@ -33,17 +39,10 @@ A MES software needs to have 3 basic components.
 
 ***
 
-## Procedure Management
-* Recipe Designing
-
-***
-
 ## Warehouse Management
 * Material Management
 * Zones/Location Management
 * Transport Execution
-
-
 
 ## Interfaces
 ![image](https://github.com/user-attachments/assets/2389ea7a-c886-4c33-9410-fb31e21f3a5a)
