@@ -48,3 +48,4 @@ A MES software needs to have 3 basic components.
 ## Interfaces
 ![image](https://github.com/user-attachments/assets/2389ea7a-c886-4c33-9410-fb31e21f3a5a)
 
+# 5. USE CASES & USE FUNCTIONS
