@@ -42,3 +42,9 @@ A MES software needs to have 3 basic components.
 * Material Management
 * Zones/Location Management
 * Transport Execution
+
+
+
+## Interfaces
+![image](https://github.com/user-attachments/assets/2389ea7a-c886-4c33-9410-fb31e21f3a5a)
+
