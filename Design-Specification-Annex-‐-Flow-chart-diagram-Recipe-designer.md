@@ -4,10 +4,20 @@
 
     | User Function ID | Description |
     |------------------|:------------|
-    | UF_PRC_RecipeDesignAddElement | By clicking with the right button in the canvas it is possible to add a Recipe Element (e.g. Decision).|
-    | UF_PRC_RecipeDesignAddPipe | By selecting an origin element and right-clicking a target element is possible to add connection pipe.|
-    | UF_PRC_RecipeDesignDeleteElement | By clicking with the right button and select the option "Delete element" it is possible to delete Recipe.|
-    | UF_PRC_RecipeDesignDeleteElementOutput | By clicking with the right button and select the option "Delete output" it is possible to delete all the pipes connected to the selected element.|
-    | UF_PRC_RecipeSave | Is possible to save the Recipe using the Menu "File -> Save" and defining a name for the Recipe.|
-    | UF_PRC_RecipeLoad | Is possible to load a previously saved Recipe using the Menu "File -> Load" and selecting a previously saved Recipe.|
-1. Test Markdown
+    | UF_PRC_RecipeDesignAddDecision | Add a decision by right clicking on empty canvas and selecting Decision from drop down menu.|
+    | UF_PRC_RecipeDesignAddPipeBend | Add a pipe bend by right clicking on empty canvas and selecting PipeBend from drop down menu.|
+    | UF_PRC_RecipeDesignMoveElement | Move elements by left clicking on element ( source, sink, decision or pipe bend ) and moving mouse with SHIFT key pressed.|
+    | UF_PRC_RecipeDesignConnectElement | Connect elements with straight lines left clicking on first, then right clicking on second*|
+    | UF_PRC_RecipeDesignUsePipeBed | Use pipe bends to make connections avoid other elements.|
+    | UF_PRC_RecipeDesignEditQuestion | Edit question in decision with left click, then right clicki, then select Edit from pop-up menu.|
+    | UF_PRC_RecipeDesignDeleteDecision | Delete decision with left click, then right clicki, then select Delete selected from pop-up menu.|
+    | UF_PRC_RecipeDesignDeleteOutput | Delete output connections from decision with left click, then right clicki, then select Delete connections from pop-up menu.|
+    | UF_PRC_RecipeDesignEditTitle | Edit title by left clicking then right clicking on source*|
+    | UF_PRC_RecipeDesignZoom | Zoom view by rotating mouse wheel.|
+    | UF_PRC_RecipeDesignPan | Pan view by by left clicking on empty canvaa and moving mouse with SHIFT key pressed.|
+    | UF_PRC_RecipeDesignNewFile | File - New replaces current recipe with initial recipe contain only a source and two sinks.|
+    | UF_PRC_RecipeDesignOpenFile | File - Open replaces current recipe with saved recipe in selected file.|
+    | UF_PRC_RecipeDesignSaveFile | File - Save saves current recipe to a selected file. Filename defaults to recipe title.|
+    | UF_PRC_RecipeDesignMode | Mode - Run start the recipe runner.|
+    | UF_PRC_RecipeDesignHelp | Help - Usage displays how to use help.|
+    | UF_PRC_RecipeDesignAbout | Help - About displays copyright and licence.|
