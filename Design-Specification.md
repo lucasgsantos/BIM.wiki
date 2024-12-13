@@ -22,9 +22,47 @@
     1. Interfaces
 ![image](https://github.com/user-attachments/assets/1b09f9a7-8579-48a5-bbfa-e5fd2c7bd9d6)<br><br>
 1. USE CASES & USE FUNCTIONS
-    1. User Functions for Material Master Management
-
+    1. Unit of Measure
+A Unit of Measure is the attribute assigned to a material in order to define its quantification aspect.
     | User Function ID | Description |
     |------------------|:------------|
-    | UF_MM_UOMAdd | Add new UOM (Unit of Measure).|
-    | UF_MM_UOMDel | Delete existing UOM (Unit of Measure).|
+    | UF_WM_UOMNew | Create a new UOM (Unit of Measure).|
+    | UF_WM_UOMDel | Delete existing UOM (Unit of Measure) if is not being used by any other entity.|
+    1. Material Master
+A material is a definition of a resource that can be consumed or produced. The Material Master Data is responsible for catalog all the different types of resources.
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_WM_MATNew | Create a new Material Master and define its UOM.|
+    | UF_WM_MATDel | Delete existing Material Master if is not being used by any other entity.|
+    | UF_WM_MATUpd | Edit and Update an existing Material Master if is not being used by any other entity.|
+    1. Batch Master
+A Batch is a way to control a part of the Material that has a specific characteristic based on its origin.
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_WM_BATNew | Create a new Batch Master for a existing Material.|
+    | UF_WM_BATDel | Delete existing Batch Master if is not being used by any other entity.|
+    | UF_WM_BATUpd | Edit and Update an existing Bath Master if is not being used by any other entity.|
+    1. Process Order
+A Process Order is a operation that was planned to be executed in order to produce a Batch of a Material..
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_PM_ORDERNew | Create a new Process Order for a existing Material.|
+    | UF_PM_ORDERDel | Delete existing Process Order if is not being used by any other entity.|
+    | UF_PM_ORDERBatch | Assign an existing Batch to the Process Order.|
+    | UF_PM_ORDERUpd | Edit and Update an existing Process Order if is not being used by any other entity.|
+    1. Locations
+A location is an address where a Batch or part of it can be stored.
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_WM_LOCNew | Create a new Location.|
+    | UF_WM_LOCDel | Delete existing Location if is not being used by any other entity.|
+    1. Transport Execution
+A Transport is the action executed to a Batch or part of it that changes its location .
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_WM_TRANSPExec | Select an existing Batch in an existing location and define what quantity of it it will be moved to a different location.|
+    1. Goods Issue
+A goods issue is the movement (removal) of a batch of a material out of the . In short, it means the issuing of goods or materials from the warehouse to the production or manufacturing process unit.
+    | User Function ID | Description |
+    |------------------|:------------|
+    | UF_WM_GoodsIssue | TBD.....|
