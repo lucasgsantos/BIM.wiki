@@ -2,7 +2,7 @@
 **Focused on MBR, Recipe Design, Process Instructions, and Electronic Batch Record Execution**  
 
 ## **1. Introduction**  
-This document outlines the design specification for a **Manufacturing Execution System (MES)** based on industry-leading MES platforms (e.g., Siemens Opcenter Execution, Rockwell PharmaSuite, Werum PAS-X, Honeywell POMSnet). The focus areas include:  
+This document outlines the design specification for a **Manufacturing Execution System (MES)**. The focus areas include:  
 - **Master Batch Record (MBR) Design**  
 - **Recipe & Workflow Design**  
 - **Process Instructions & Operator Guidance**  
